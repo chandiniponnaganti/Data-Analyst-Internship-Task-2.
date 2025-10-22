@@ -2,9 +2,7 @@
 
 This repository contains the deliverable for the Data Analyst Internship Task 2. The objective was to load the Sample Superstore sales data into Power BI and create a visual report that tells a compelling story.
 
-## Dashboard Screenshot
 
-*(Insert your final dashboard screenshot here)*
 
 ## Dashboard Story & Insights
 
